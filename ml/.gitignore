@@ -1,0 +1,8 @@
+# datasets and generated results stay out of git
+data/
+outputs/
+*.zip
+*.mp3
+*.keras
+__pycache__/
+.venv/
