@@ -3,6 +3,5 @@ data/
 outputs/
 *.zip
 *.mp3
-*.keras
 __pycache__/
 .venv/

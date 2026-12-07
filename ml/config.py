@@ -16,15 +16,3 @@ T_MIN_KGF, T_MAX_KGF = 30.0, 250.0
 # Tension-meter calibration (pooled quadratic fit for 2.0 mm spokes, see bike-tension-converter)
 METER_COEF = (24.9188245263, -82.725920818, 98.8177989573)
 METER_KGF_RANGE = (50.0, 150.0)   # outside this the fit is extrapolated
-
-# Spectrogram (CNN input)
-N_FFT = 2048                 # 46 ms window -> 21.5 Hz per bin
-HOP = 256                    # 5.8 ms between columns
-F_LO, F_HI = 100.0, 2000.0   # keep the fundamental and the first few overtones
-
-# Training
-SEED = 0
-N_FOLDS = 5
-AUG_COPIES = 4               # augmented copies per training clip
-EPOCHS = 300
-BATCH = 16
