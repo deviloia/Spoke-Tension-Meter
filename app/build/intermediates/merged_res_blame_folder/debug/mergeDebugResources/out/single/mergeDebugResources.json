@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.spoketension.meter.app-debug-35:/layout_activity_wheel_setup.xml.flat",
+        "source": "com.spoketension.meter.app-main-37:/layout/activity_wheel_setup.xml"
+    },
+    {
+        "merged": "com.spoketension.meter.app-debug-35:/layout_activity_measure.xml.flat",
+        "source": "com.spoketension.meter.app-main-37:/layout/activity_measure.xml"
+    },
+    {
+        "merged": "C:\\Users\\deviloia\\.gradle\\daemon\\8.7\\com.spoketension.meter.app-debug-35:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\deviloia\\.gradle\\daemon\\8.7\\com.spoketension.meter.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.spoketension.meter.app-debug-35:/layout_activity_wheel_list.xml.flat",
+        "source": "com.spoketension.meter.app-main-37:/layout/activity_wheel_list.xml"
+    },
+    {
+        "merged": "com.spoketension.meter.app-debug-35:/layout_activity_result.xml.flat",
+        "source": "com.spoketension.meter.app-main-37:/layout/activity_result.xml"
+    }
+]

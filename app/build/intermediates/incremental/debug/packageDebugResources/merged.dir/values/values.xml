@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_wheel">+ New wheel</string>
+    <string name="after">after</string>
+    <string name="algorithm_lab">Algorithm lab (FFT / MatrixPencil / YIN)</string>
+    <string name="already_measured">Already measured — a new pluck replaces it</string>
+    <string name="app_name">Spoke Tension</string>
+    <string name="diameter">Spoke diameter (mm)</string>
+    <string name="done">Done</string>
+    <string name="expect_left">Expected tension, left (kgf) — rear: non-gear · front: disc</string>
+    <string name="expect_right">Expected tension, right (kgf) — rear: gear · front: non-disc</string>
+    <string name="front">Front</string>
+    <string name="gcm_defaultSenderId" translatable="false">875538834516</string>
+    <string name="google_api_key" translatable="false">AIzaSyAQNYcPtNvJI4dYX-HcSR13EE-mf-zr18U</string>
+    <string name="google_app_id" translatable="false">1:875538834516:android:d2607cc3439631472ab9c1</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAQNYcPtNvJI4dYX-HcSR13EE-mf-zr18U</string>
+    <string name="google_storage_bucket" translatable="false">spoke-tension-meter.firebasestorage.app</string>
+    <string name="invalid_input">Fill in every field with a positive value. Spoke count must be even.</string>
+    <string name="invalid_wheel">This wheel has fewer than 2 spokes. Create it again.</string>
+    <string name="legend_expected">- - expected</string>
+    <string name="length_left">Left spoke length (mm) — rear: non-gear side · front: disc side</string>
+    <string name="length_right">Right spoke length (mm) — rear: gear side · front: non-disc side</string>
+    <string name="listen">Start listening</string>
+    <string name="load_failed">Load failed: %1$s</string>
+    <string name="loading">Loading…</string>
+    <string name="material">Material</string>
+    <string name="measure">Measure</string>
+    <string name="measure_again">Measure again</string>
+    <string name="measure_side">Measure %1$s</string>
+    <string name="measured_count">%1$d / %2$d</string>
+    <string name="mic_required">Microphone permission is required.</string>
+    <string name="new_session">New session</string>
+    <string name="next">▶</string>
+    <string name="no_wheels">No wheels yet. Tap “+ New wheel”.</string>
+    <string name="of_n">/ %1$d</string>
+    <string name="pluck_now">Pluck this spoke</string>
+    <string name="prev">◀</string>
+    <string name="project_id" translatable="false">spoke-tension-meter</string>
+    <string name="rear">Rear</string>
+    <string name="record_failed">Recording failed: %1$s</string>
+    <string name="remeasure">Re-measure</string>
+    <string name="result_summary">%1$d / %2$d spokes measured</string>
+    <string name="retry_save">Retry save</string>
+    <string name="rim_max">Rim max tension (kgf)</string>
+    <string name="save">Save</string>
+    <string name="save_failed">Save failed: %1$s</string>
+    <string name="saved">Saved</string>
+    <string name="saving">Saving…</string>
+    <string name="session_title">Session: %1$s</string>
+    <string name="side_done">Side complete</string>
+    <string name="side_done_hint">Every spoke on this side is measured. Tap Done.</string>
+    <string name="side_left_front">Disc side (L)</string>
+    <string name="side_left_rear">Non-gear side (L)</string>
+    <string name="side_right_front">Non-disc side (R)</string>
+    <string name="side_right_rear">Gear side (R)</string>
+    <string name="spoke_count">Number of spokes</string>
+    <string name="spoke_saved">Spoke %1$d</string>
+    <string name="stop">Stop</string>
+    <string name="tap_listen">Tap Start listening</string>
+    <string name="wheel_name">Wheel name</string>
+    <string name="wheel_not_found">This wheel could not be found.</string>
+    <string name="wheel_row">%1$s · %2$s · %3$d spokes · %4$s</string>
+    <string name="why_danger">%1$.1f kgf is above the rim limit of %2$.0f kgf.</string>
+    <string name="why_disagree">Sally %1$.1f Hz vs MatrixPencil %2$.1f Hz differ by %3$.1f Hz (max %4$.0f Hz).</string>
+    <string name="why_loose">%1$.1f kgf is %2$.0f%% below the expected %3$.0f kgf (limit %4$.0f%%). Tighten it.</string>
+    <string name="why_no_mp">Sally found %1$.1f Hz but MatrixPencil found nothing to confirm it.</string>
+    <string name="why_over_limit">%1$.1f kgf is above the rim limit of %2$.0f kgf. Probably a mis-read.</string>
+    <string name="why_uneven">%1$.1f kgf is %2$+.0f%% from the expected %3$.0f kgf (limit ±%4$.0f%%).</string>
+    <style name="Theme.SpokeTension" parent="Theme.Material3.DayNight"/>
+</resources>
