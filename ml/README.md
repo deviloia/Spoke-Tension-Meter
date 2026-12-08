@@ -33,7 +33,7 @@ Results go to `outputs/`: `physics_metrics.csv` and `physics_scatter.png`.
 |---|---|---|
 | 1 | `load_dataset.py` | read metadata + MP3, resample to 44.1 kHz, data-quality flags |
 | 2 | `segment.py` | find the tap, skip the 40 ms click, cut a 0.5 s clip |
-| 3 | `f0.py` | fundamental frequency: FFT peak + interpolation + octave check, YIN cross-check |
+| 3 | `f0.py` | fundamental frequency, FFT only: peak in the plausible band + octave check + interpolation (no YIN) |
 | 4 | `physics.py` | string / simply supported / clamped formulas, meter calibration |
 | 5 | `eval_physics.py` | formulas vs tension meter: bias, MAE, RMSE, Bland-Altman limits, R^2 |
 | - | `prepare.py`, `metrics.py`, `config.py` | glue, agreement statistics, all settings |

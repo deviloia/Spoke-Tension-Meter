@@ -28,5 +28,5 @@ def prepare(data_dir, wheel=None, environment=None, limit=None):
         ))
     for key in rows[0]:
         df[key] = [row[key] for row in rows]
-    print(f"f0 found for {np.isfinite(df.f0).sum()} clips; FFT and YIN agree on {int(df.agree.sum())}")
+    print(f"f0 found for {np.isfinite(df.f0).sum()} of {len(df)} clips")
     return df.drop(columns=["audio"])
