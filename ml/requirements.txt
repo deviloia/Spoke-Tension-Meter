@@ -1,0 +1,5 @@
+numpy
+scipy
+pandas
+soundfile>=0.12   # bundled libsndfile >= 1.1 decodes MP3
+matplotlib
